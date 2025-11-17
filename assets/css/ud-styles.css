@@ -552,7 +552,7 @@ p {
   background-clip: text;
   display: block;
   font-weight: 800;
-  margin-top: -10px;
+  margin-top: 0;
 }
 
 @media only screen and (min-width: 768px) and (max-width: 991px) {
@@ -586,7 +586,7 @@ p {
 }
 
 .ud-hero-desc.intro {
-  margin-top: -15px;
+  margin-top: 0;
 }
 @media (max-width: 767px) {
   .ud-hero-content .ud-hero-desc {
